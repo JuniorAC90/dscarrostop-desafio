@@ -1,3 +1,7 @@
+#dsct-cars-container {
+    background-color: var(--dsct-color-bg-primary);
+}
+
 .dsct-cars {
     display: flex;
     flex-direction: column;
@@ -5,14 +9,25 @@
     margin: 0 20px ;
 }
 
-.dsct-cars h2 {
+.dsct-cars h2, .dsct-comments h2 {
     margin: 25px 0;
     font-size: 20px;
     color: var(--dsct-color-font-primary);
 }
 
+#dsct-comments-container {
+    background-color: var(--dsct-color-bg-tertiary);
+}
+
+.dsct-comments {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 20px ;
+}
+
 @media(min-width: 1200px) {
-    .dsct-cars h2 {
+    .dsct-cars h2, .dsct-comments h2 {
         font-size: 32px;
     }
 }
