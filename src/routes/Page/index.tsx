@@ -1,5 +1,6 @@
 import CardCar from '../../components/CardCar';
 import CardComment from '../../components/CardComment';
+import Footer from '../../components/Footer';
 import Header from '../../components/Header';
 import './styles.css';
 
@@ -26,6 +27,7 @@ export default function Page() {
                     </div>
                 </section>
             </main>
+            <Footer />
         </>
     );
 }
