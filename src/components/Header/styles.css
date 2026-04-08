@@ -7,16 +7,12 @@ header {
 }
 
 header h1 {
-    
     color: var(--dsct-color-font-tertiary);
     font-size: 20px;
-    margin: 20px 0;
 }
 
 @media(min-width: 1200px) {
-
     header h1 {
         font-size: 24px;
-        margin: 17px 0;
     }
 }
