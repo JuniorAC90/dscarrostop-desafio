@@ -1,0 +1,31 @@
+.dsct-card-car {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid var(--dsct-color-card-border);
+    border-radius: 10px;
+    margin-bottom: 25px;
+    width: 100%;
+    max-width: 746px;
+}
+
+.dsct-card-car img {
+    width: 260px;
+    margin: 10px;
+}
+
+.dsct-card-car h3 {
+    font-size: 16px;
+    color: var(--dsct-color-font-primary);
+    margin-bottom: 10px;
+}
+
+@media(min-width: 1200px) {
+    .dsct-card-car img {
+        width: 390px;
+    }
+
+    .dsct-card-car h3 {
+        font-size: 20px;
+    }
+}
